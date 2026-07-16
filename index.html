@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ALL DOBLENG TOOLS - FAISDOBLENG</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- ===== LOADING ===== -->
+<div id="loading">
+    <div class="logo">ALL DOBLENG</div>
+    <div class="bar-wrap"><div class="bar-fill" id="progressFill"></div></div>
+    <div class="sub">LOADING...</div>
+</div>
+
+<!-- ===== APP ===== -->
+<div id="app">
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="brand">ALL<span>TOOLS</span></div>
+        <button class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></button>
+    </header>
+
+    <!-- ===== TABS ===== -->
+    <div class="tabs" id="tabs">
+        <button class="active" data-tab="fakewa"><i class="fas fa-phone"></i> Fake WA</button>
+        <button data-tab="fakebca"><i class="fas fa-university"></i> Fake BCA</button>
+        <button data-tab="fakeff"><i class="fas fa-gamepad"></i> Fake FF</button>
+        <button data-tab="fakeffduo"><i class="fas fa-users"></i> FF Duo</button>
+    </div>
+
+    <!-- ===== PANEL FAKE WA ===== -->
+    <div class="panel active" id="panel-fakewa">
+        <div class="glass">
+            <h2><i class="fas fa-phone"></i> Fake Notif WhatsApp</h2>
+            <p class="subtitle">Buat notifikasi WhatsApp palsu.</p>
+            <div class="form-group">
+                <label><i class="fas fa-user"></i> Username</label>
+                <input type="text" id="wa_username" placeholder="ZennzXD 💫" value="ZennzXD 💫">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-comment"></i> Pesan</label>
+                <input type="text" id="wa_chat" placeholder="Haii sayangg..." value="Haii sayangg udah makan belumm? 🥺">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-calendar"></i> Tanggal</label>
+                <input type="text" id="wa_tanggal" placeholder="Senin, 6 Maret" value="Senin, 6 Maret">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-clock"></i> Jam</label>
+                <input type="text" id="wa_jam" placeholder="6.39" value="6.39">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-image"></i> Foto Profil (URL)</label>
+                <input type="text" id="wa_ppurl" placeholder="https://example.com/pp.jpg" value="https://uploader.zenzxz.dpdns.org/uploads/1772884412595.jpeg">
+            </div>
+            <button class="btn" id="btnFakeWA"><i class="fas fa-wand-magic-sparkles btn-text"></i><span class="btn-text">Buat Fake WA</span><i class="fas fa-spinner spinner"></i></button>
+            <div class="preview-box" id="waPreview"><img id="waResultImg" src=""><br><button class="download-btn" id="waDownloadBtn"><i class="fas fa-download"></i> Download</button></div>
+        </div>
+    </div>
+
+    <!-- ===== PANEL FAKE BCA ===== -->
+    <div class="panel" id="panel-fakebca">
+        <div class="glass">
+            <h2><i class="fas fa-university"></i> Fake BCA</h2>
+            <p class="subtitle">Buat screenshot saldo BCA palsu.</p>
+            <div class="form-group">
+                <label><i class="fas fa-user"></i> Nama</label>
+                <input type="text" id="bca_nama" placeholder="RIN IMUP" value="RIN IMUP">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-credit-card"></i> No. Rekening</label>
+                <input type="text" id="bca_rek" placeholder="111 - 222 - 3333" value="111 - 222 - 3333">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-money-bill"></i> Saldo</label>
+                <input type="text" id="bca_saldo" placeholder="1,000,000" value="1,000,000">
+            </div>
+            <button class="btn" id="btnFakeBCA"><i class="fas fa-wand-magic-sparkles btn-text"></i><span class="btn-text">Buat Fake BCA</span><i class="fas fa-spinner spinner"></i></button>
+            <div class="preview-box" id="bcaPreview"><img id="bcaResultImg" src=""><br><button class="download-btn" id="bcaDownloadBtn"><i class="fas fa-download"></i> Download</button></div>
+        </div>
+    </div>
+
+    <!-- ===== PANEL FAKE FF ===== -->
+    <div class="panel" id="panel-fakeff">
+        <div class="glass">
+            <h2><i class="fas fa-gamepad"></i> Fake Lobby Free Fire</h2>
+            <p class="subtitle">Buat screenshot lobby Free Fire palsu.</p>
+            <div class="form-group">
+                <label><i class="fas fa-user"></i> Nama Player</label>
+                <input type="text" id="ff_name" placeholder="Kyuu Depeloger" value="Kyuu Depeloger">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-image"></i> Pilih Template</label>
+                <div class="ff-grid" id="ffGrid"></div>
+            </div>
+            <button class="btn" id="btnFakeFF"><i class="fas fa-wand-magic-sparkles btn-text"></i><span class="btn-text">Buat Fake FF</span><i class="fas fa-spinner spinner"></i></button>
+            <div class="preview-box" id="ffPreview"><img id="ffResultImg" src=""><br><button class="download-btn" id="ffDownloadBtn"><i class="fas fa-download"></i> Download</button></div>
+        </div>
+    </div>
+
+    <!-- ===== PANEL FAKE FF DUO ===== -->
+    <div class="panel" id="panel-fakeffduo">
+        <div class="glass">
+            <h2><i class="fas fa-users"></i> Fake FF Duo</h2>
+            <p class="subtitle">Buat screenshot lobby Free Fire Duo palsu.</p>
+            <div class="form-group">
+                <label><i class="fas fa-user"></i> Player 1</label>
+                <input type="text" id="ffduo_name1" placeholder="Erine" value="Erine">
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-user"></i> Player 2</label>
+                <input type="text" id="ffduo_name2" placeholder="Lynx" value="Lynx">
+            </div>
+            <button class="btn" id="btnFakeFFDuo"><i class="fas fa-wand-magic-sparkles btn-text"></i><span class="btn-text">Buat Fake FF Duo</span><i class="fas fa-spinner spinner"></i></button>
+            <div class="preview-box" id="ffduoPreview"><img id="ffduoResultImg" src=""><br><button class="download-btn" id="ffduoDownloadBtn"><i class="fas fa-download"></i> Download</button></div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer"><strong>FAISDOBLENG</strong><br><small>ALL DOBLENG TOOLS © 2026</small></div>
+
+</div>
+
+<!-- ===== TOAST ===== -->
+<div class="toast" id="toast"></div>
+
+<!-- ===== SCRIPT ===== -->
+<script src="script.js"></script>
+</body>
+</html>
